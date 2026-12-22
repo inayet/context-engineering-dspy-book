@@ -853,7 +853,7 @@ torch==2.13.0
     #   accelerate
     #   context-engineering-dspy-book
     #   peft
-tornado==6.5.2
+tornado==6.6.1
     # via
     #   ipykernel
     #   jupyter-client
