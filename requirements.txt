@@ -423,7 +423,7 @@ mlflow-tracing==3.15.1
     # via mlflow
 mpmath==1.3.0
     # via sympy
-msgpack==1.1.2
+msgpack==1.2.3
     # via fal-client
 multidict==6.7.0
     # via
