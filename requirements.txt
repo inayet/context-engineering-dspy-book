@@ -212,7 +212,7 @@ gepa==0.1.1
     #   dspy
 gitdb==4.0.12
     # via gitpython
-gitpython==3.1.45
+gitpython==3.2.1
     # via mlflow-skinny
 google-ai-generativelanguage==0.6.15
     # via google-generativeai
