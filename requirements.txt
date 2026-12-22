@@ -417,7 +417,7 @@ mistune==3.3.3
     # via nbconvert
 mlflow==3.15.1
     # via context-engineering-dspy-book
-mlflow-skinny==3.15.1
+mlflow-skinny==3.18.0
     # via mlflow
 mlflow-tracing==3.15.1
     # via mlflow
