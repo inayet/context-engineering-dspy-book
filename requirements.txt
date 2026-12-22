@@ -413,7 +413,7 @@ matplotlib-inline==0.2.1
     #   ipython
 mdurl==0.1.2
     # via markdown-it-py
-mistune==3.3.3
+mistune==3.3.4
     # via nbconvert
 mlflow==3.15.1
     # via context-engineering-dspy-book
