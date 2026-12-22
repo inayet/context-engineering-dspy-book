@@ -578,7 +578,7 @@ pexpect==4.9.0 ; sys_platform != 'emscripten' and sys_platform != 'win32'
     # via ipython
 phonenumbers==9.0.34
     # via presidio-analyzer
-pillow==12.0.0
+pillow==13.0.0
     # via
     #   context-engineering-dspy-book
     #   matplotlib
