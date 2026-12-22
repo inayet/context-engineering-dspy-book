@@ -34,7 +34,7 @@ dependencies = [
     "rouge>=1.0.1",
     "torch>=2.6",
     "tqdm>=4.67",
-    "transformers>=4.53,<5",
+    "transformers>=4.53,<6",
     "trl>=0.24,<0.25",
 ]
 
