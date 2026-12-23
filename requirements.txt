@@ -813,7 +813,7 @@ sqlalchemy==2.0.44
     #   alembic
     #   mlflow
     #   optuna
-sqlparse==0.5.4
+sqlparse==0.6.1
     # via mlflow-skinny
 srsly==2.5.3
     # via
