@@ -394,7 +394,7 @@ levenshtein==0.27.1
     # via context-engineering-dspy-book
 litellm==1.80.7
     # via dspy
-mako==1.3.10
+mako==1.4.2
     # via alembic
 markdown-it-py==4.2.0
     # via rich
